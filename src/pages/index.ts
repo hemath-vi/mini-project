@@ -1,0 +1,9 @@
+export { LandingPage } from './LandingPage';
+export { LoginPage } from './LoginPage';
+export { SignupPage } from './SignupPage';
+export { HomePage } from './HomePage';
+export { RepositoryPage } from './RepositoryPage';
+export { AddRepositoryPage } from './AddRepositoryPage';
+export { ProfilePage } from './ProfilePage';
+export { AboutPage } from './AboutPage';
+export { ContactPage } from './ContactPage';
